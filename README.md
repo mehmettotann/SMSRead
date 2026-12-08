@@ -67,3 +67,9 @@ app/src/main/java/com/example/smsread/
 - **Minimum SDK:** Android 8.0 (API 26)
 - **Hedef SDK:** Android 14 (API 34)
 - **Dil & UI:** Kotlin, Jetpack Compose (Material 3)
+
+---
+
+## Lisans
+
+Bu proje tamamen açık kaynaklıdır ve [MIT Lisansı](LICENSE) altında sunulmaktadır; dilediğiniz gibi kullanabilir, değiştirebilir ve paylaşabilirsiniz.
